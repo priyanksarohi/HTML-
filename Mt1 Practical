@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apple Smartphone</title>
+</head>
+<body>
+
+    <h1>Apple iPhone</h1>
+
+    <h2>iPhone Image</h2>
+    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab"
+         alt="Smartphone Image" width="150">
+
+    <h2>Short Product Description</h2>
+    <p>
+        Apple iPhone is a popular smartphone known for its
+        stylish design, powerful performance and advanced camera.
+    </p>
+
+    <h2>Features of iPhone</h2>
+    <ol>
+        <li>High-quality camera</li>
+        <li>Fast profamance</li>
+        <li>Secure Face ID</li>
+    </ol>
+
+    <h2>Official Apple Website</h2>
+    <a href="https://www.apple.com/" target="_blank">
+        Visit Apple Official Website
+    </a>
+
+    <h2>Apple Advertisement Video</h2>
+    <p>
+        <a href="https://www.youtube.com/@Apple/videos"
+           target="_blank">
+            Watch Apple Advertisement Videos on YouTube
+        </a>
+    </p>
+
+    <h2>iPhone Versions and Prices</h2>
+    <table border="2" cellpadding="10">
+        <tr>
+            <th>iPhone Version</th>
+            <th>Old Price</th>
+            <th>New Price</th>
+        </tr>
+        <tr>
+            <td>iPhone 13</td>
+            <td>₹59,900</td>
+            <td>₹49,900</td>
+        </tr>
+        <tr>
+            <td>iPhone 14</td>
+            <td>₹69,900</td>
+            <td>₹59,900</td>
+        </tr>
+        <tr>
+            <td>iPhone 15</td>
+            <td>₹79,900</td>
+            <td>₹69,900</td>
+        </tr>
+    </table>
+        <p><strong>Name : </strong>Priyank Sarohi </p>
+        <p><strong>Admission No. : </strong>2026B15310032 </p>
+        <p><strong>Branch : </strong>B.tech CSE. </p>
+        <p><strong>Section : </strong>AI-ML 4. </p>
+</body>
+</html>
