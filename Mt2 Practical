@@ -1,0 +1,127 @@
+   <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Menu</title>
+    <style>
+        body {
+            background-color: #fff8e7;
+            font-family: Arial;
+            text-align: center;
+            margin: 20px;
+        }
+        .header {
+            background-color: brown;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        h2 {
+            color: darkgreen;
+        }
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .box {
+            background-color: white;
+            border: 2px solid brown;
+            border-radius: 10px;
+            width: 250px;
+            margin: 15px;
+            padding: 10px;
+        }
+        .box img {
+            width: 230px;
+            height: 160px;
+        }
+        .price {
+            color: red;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .rating {
+            color: orange;
+        }
+        button {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>My Restaurant</h1>
+        <p>Fresh and tasty food</p>
+    </div>
+
+    <h2>Our Menu</h2>
+
+    <div class="menu">
+
+        <div class="box">
+            <img src="https://api.pizzahut.io/v1/content/en-in/in-1/images/pizza/veggie-supreme.4bbddf98eccea9929192db1494ba3678.1.jpg" alt="Pizza">
+            <h2>Pizza</h2>
+            <p>Cheese pizza with fresh vegetables.</p>
+            <p class="price">Rs. 199</p>
+            <p class="rating">★★★★★</p>
+            <button onclick="alert('Pizza added to cart')">Add to Cart</button>
+        </div>
+
+        <div class="box">
+            <img src="https://assets.epicurious.com/photos/5c745a108918ee7ab68daf79/1:1/w_2560%2Cc_limit/Smashburger-recipe-120219.jpg" alt="Burger">
+            <h2>Burger</h2>
+            <p>Veg burger with cheese and sauce.</p>
+            <p class="price">Rs. 99</p>
+            <p class="rating">★★★★☆</p>
+            <button onclick="alert('Burger added to cart')">Add to Cart</button>
+        </div>
+
+        <div class="box">
+            <img src="https://www.cookwithkushi.com/wp-content/uploads/2016/07/best_white_sauce_pasta_bechamel_sauce-500x500.jpg" alt="Pasta">
+            <h2>Pasta</h2>
+            <p>Creamy white sauce pasta.</p>
+            <p class="price">Rs. 149</p>
+            <p class="rating">★★★★☆</p>
+            <button onclick="alert('Pasta added to cart')">Add to Cart</button>
+        </div>
+
+        <div class="box">
+            <img src="https://media-cdn2.greatbritishchefs.com/media/cqfbszpf/pali-hill0064-selects.whqc_735x1102q80.jpg" alt="Dosa">
+            <h2>Masala Dosa</h2>
+            <p>Crispy dosa with potato filling.</p>
+            <p class="price">Rs. 80</p>
+            <p class="rating">★★★★★</p>
+            <button onclick="alert('Masala Dosa added to cart')">Add to Cart</button>
+        </div>
+
+        <div class="box">
+            <img src="https://shwetainthekitchen.com/wp-content/uploads/2023/03/vegetable-noodles.jpg" alt="Noodles">
+            <h2>Noodles</h2>
+            <p>Spicy noodles with vegetables.</p>
+            <p class="price">Rs. 120</p>
+            <p class="rating">★★★☆☆</p>
+            <button onclick="alert('Noodles added to cart')">Add to Cart</button>
+        </div>
+
+        <div class="box">
+            <img src="https://www.recipetineats.com/tachyon/2023/01/Rum-and-raisin-ice-cream-in-cone.jpg" alt="Ice Cream">
+            <h2>Ice Cream</h2>
+            <p>Cold chocolate ice cream.</p>
+            <p class="price">Rs. 60</p>
+            <p class="rating">★★★★★</p>
+            <button onclick="alert('Ice Cream added to cart')">Add to Cart</button>
+        </div>
+
+    </div>
+        <p><strong>Name : </strong>Priyank Sarohi </p>
+        <p><strong>Admission No. : </strong>2026B15310032 </p>
+        <p><strong>Branch : </strong>B.tech CSE. </p>
+        <p><strong>Section : </strong>AI-ML 4. </p>
+</body>
+</html>
